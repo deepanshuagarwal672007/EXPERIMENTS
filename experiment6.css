@@ -1,0 +1,40 @@
+#header{
+    text-align: center;
+    background-color: black;
+    color: white;
+   
+    padding: 20px;
+    margin: 0;
+    border: 10px solid white;
+}
+#cut{
+     text-decoration: line-through;
+}
+#rupee{
+    color: green;
+}
+/* #cart{
+    color: white;
+    background-color: blue;
+    height: 40px;
+    width: 480px;
+    text-align: center;
+    padding-top: 20px;
+    margin: 10px auto; */
+}
+#border{
+    text-align: left;
+    border: 5px solid black;
+}
+#finalborder{
+    border: 2px solid black;
+    text-align: center;
+}
+button{
+    background-color: blue;
+    color: white;
+    width: 400px;
+    padding: 15px;
+    font-size: 16px;
+    border: none;
+}

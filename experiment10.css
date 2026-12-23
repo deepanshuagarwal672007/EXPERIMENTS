@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    background-color: black;
+}
+.shop {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.menu {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-left: 40px;
+}
+.help {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    white-space: nowrap;
+}
+
+.help a {
+    font-weight: bold;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.icon-close {
+    display: none;
+}
+
+@media (max-width: 1024px) {
+    .menu {
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        justify-content: flex-start;
+    }
+
+    .hamburger {
+        display: block;
+        margin-left: 15px;
+    }
+    .help {
+        margin-left: auto;
+        gap: 15px;
+    }
+    .menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex: none;
+        flex-direction: column;
+        gap: 15px;
+        margin-left: 0;
+        padding: 20px 0;
+        text-align: center;
+        background-color: black;
+    }
+
+    .menu-toggle:checked ~ .menu {
+        display: flex;
+    }
+
+    .menu-toggle:checked ~ .hamburger .icon-open {
+        display: none;
+    }
+    .menu-toggle:checked ~ .hamburger .icon-close {
+        display: inline;
+    }
+}
